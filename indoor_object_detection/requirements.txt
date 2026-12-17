@@ -1,0 +1,11 @@
+
+ultralytics
+torch
+torchvision
+opencv-python
+numpy
+pandas
+matplotlib
+Pillow
+PyYAML
+scikit-learn
