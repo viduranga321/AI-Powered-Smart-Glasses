@@ -1,0 +1,18 @@
+
+# Indoor Object Detection Dataset
+
+path: /content/Final_Combined_Dataset
+
+train: images/train
+val: images/val
+test: images/test
+
+nc: 6
+
+names:
+  0: chair
+  1: table
+  2: door
+  3: stairs
+  4: person
+  5: sofa
